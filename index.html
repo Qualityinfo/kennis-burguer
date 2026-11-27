@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kennis Burguer — Hamburgueria em Goianira - GO</title>
+  <meta name="description" content="Kennis Burguer em Goianira - GO. Hambúrgueres artesanais de R$ 20 a R$ 40, mesas externas, retirada no local e delivery. Abre às 18:00 na R. Faria Lima, 538." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header" id="topo">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Kennis Burguer - Início">
+        <span class="brand-icon" aria-hidden="true">🍔</span>
+        <div class="brand-text">
+          <span class="brand-name">KENNIS BURGUER</span>
+          <span class="brand-sub">Goianira · GO</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#localizacao">Localização</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill" id="status-pill">
+          <span class="status-dot"></span>
+          <span id="status-text">Abre às 18:00</span>
+        </span>
+        <button class="cart-btn" id="open-cart-btn" aria-label="Abrir sacola de pedidos">
+          <span>Sacola</span>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-badges">
+            <span class="badge badge-gold">★ 3,7 · 60 avaliações</span>
+            <span class="badge badge-dark">R$ 20–40 por pessoa</span>
+            <span class="badge badge-outline">Mesas externas</span>
+          </div>
+
+          <h1 class="hero-title">
+            O SABOR DA CHAPA EM <span class="text-accent">GOIANIRA</span>
+          </h1>
+
+          <p class="hero-desc">
+            Hambúrgueres suculentos preparados na hora, com ingredientes selecionados e preço justo.
+            Peça pelo delivery, retire no balcão ou aproveite nossas mesas externas a partir das <strong>18:00</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#cardapio" class="btn btn-primary">Ver Cardápio</a>
+            <a href="https://pedido.anota.ai" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Pedir no Anota.ai
+            </a>
+            <a href="https://wa.me/5562992537012" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+              WhatsApp (62) 99253-7012
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Endereço</span>
+              <span class="meta-value">R. Faria Lima, 538 - Vila Verdes Mares</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Horário</span>
+              <span class="meta-value">Abre às 18:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="burger-showcase">
+            <div class="showcase-ring"></div>
+            <div class="showcase-card">
+              <div class="burger-art">
+                <svg viewBox="0 0 240 220" class="burger-svg" role="img" aria-label="Ilustração de hambúrguer artesanal">
+                  <!-- Top bun -->
+                  <path d="M40 92 C40 42, 200 42, 200 92 Z" fill="#E59A38" />
+                  <path d="M52 78 C68 55, 172 55, 188 78" fill="none" stroke="#F4BC64" stroke-width="5" stroke-linecap="round" opacity="0.6" />
+                  <!-- Sesame seeds -->
+                  <ellipse cx="90" cy="65" rx="5" ry="2.5" transform="rotate(-15 90 65)" fill="#FFF3D6" />
+                  <ellipse cx="122" cy="57" rx="5" ry="2.5" transform="rotate(10 122 57)" fill="#FFF3D6" />
+                  <ellipse cx="152" cy="66" rx="5" ry="2.5" transform="rotate(20 152 66)" fill="#FFF3D6" />
+                  <ellipse cx="108" cy="76" rx="4.5" ry="2.2" transform="rotate(-8 108 76)" fill="#FFF3D6" />
+                  <ellipse cx="138" cy="77" rx="4.5" ry="2.2" transform="rotate(12 138 77)" fill="#FFF3D6" />
+                  <!-- Lettuce -->
+                  <path d="M32 100 Q46 88 60 100 T88 100 T116 100 T144 100 T172 100 T208 100 L204 110 Q188 118 172 110 T144 110 T116 110 T88 110 T60 110 T36 110 Z" fill="#4CAF50" />
+                  <!-- Tomato -->
+                  <rect x="44" y="108" width="152" height="11" rx="5.5" fill="#E53935" />
+                  <!-- Melted Cheddar -->
+                  <path d="M38 119 L202 119 L202 130 L176 130 L166 144 L154 130 L102 130 L90 146 L78 130 L38 130 Z" fill="#FFB300" />
+                  <!-- Patty -->
+                  <rect x="35" y="129" width="170" height="24" rx="12" fill="#5D2E1A" />
+                  <rect x="42" y="133" width="156" height="6" rx="3" fill="#7A3E24" opacity="0.65" />
+                  <!-- Bottom bun -->
+                  <path d="M42 155 L198 155 L194 176 C192 184, 182 188, 170 188 L70 188 C58 188, 48 184, 46 176 Z" fill="#D88A28" />
+                </svg>
+              </div>
+              <div class="showcase-info">
+                <span class="showcase-tag">Mais Pedido</span>
+                <h3>Kennis Duplo Cheddar</h3>
+                <p>2x blend 160g, cheddar cremoso, bacon crocante e molho da casa.</p>
+                <div class="showcase-price">R$ 34,90</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Diferenciais -->
+    <section class="features" id="diferenciais">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Por que escolher a Kennis</span>
+          <h2 class="section-title">DO BALCÃO À SUA CASA</h2>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🛵</div>
+            <h3>Pedir Delivery</h3>
+            <p>Peça pelo Anota.ai ou direto no nosso WhatsApp e receba quentinho em Goianira.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🥡</div>
+            <h3>Pedir e Retirar</h3>
+            <p>Faça seu pedido antecipado e retire direto no balcão sem precisar esperar na fila.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🪑</div>
+            <h3>Mesas Externas</h3>
+            <p>Espaço ao ar livre na Vila Verdes Mares para curtir com amigos e família à noite.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💸</div>
+            <h3>R$ 20–40 por Pessoa</h3>
+            <p>Burgers bem servidos, combos completos e porções com ótimo custo-benefício.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section class="menu-section" id="cardapio">
+      <div class="container">
+        <div class="section-header menu-header">
+          <div>
+            <span class="section-eyebrow">Monte seu pedido</span>
+            <h2 class="section-title">CARDÁPIO KENNIS BURGUER</h2>
+          </div>
+          <div class="menu-filters" role="tablist" aria-label="Categorias do cardápio">
+            <button class="filter-btn active" data-category="todos" role="tab" aria-selected="true">Todos</button>
+            <button class="filter-btn" data-category="burgers" role="tab" aria-selected="false">Burgers</button>
+            <button class="filter-btn" data-category="combos" role="tab" aria-selected="false">Combos</button>
+            <button class="filter-btn" data-category="porcoes" role="tab" aria-selected="false">Porções</button>
+            <button class="filter-btn" data-category="bebidas" role="tab" aria-selected="false">Bebidas</button>
+          </div>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <!-- Renderizado via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Localização & Horários -->
+    <section class="location-section" id="localizacao">
+      <div class="container location-grid">
+        <div class="location-info">
+          <span class="section-eyebrow">Venha nos visitar</span>
+          <h2 class="section-title">LOCALIZAÇÃO E HORÁRIO</h2>
+
+          <div class="info-list">
+            <div class="info-row">
+              <span class="info-icon">📍</span>
+              <div>
+                <strong>Endereço</strong>
+                <p>R. Faria Lima, 538 - Vila Verdes Mares<br />Goianira - GO, 75370-000</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-icon">🕕</span>
+              <div>
+                <strong>Horário de Funcionamento</strong>
+                <p>Abre às 18:00 · Atendimento presencial (mesas externas), retirada e delivery</p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-icon">📞</span>
+              <div>
+                <strong>Telefone / WhatsApp</strong>
+                <p><a href="tel:+5562992537012">(62) 99253-7012</a></p>
+              </div>
+            </div>
+
+            <div class="info-row">
+              <span class="info-icon">⭐</span>
+              <div>
+                <strong>Avaliação dos Clientes</strong>
+                <p>3,7 estrelas (60 avaliações) · Faixa de preço: R$ 20–40 por pessoa</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=R.+Faria+Lima,+538+-+Vila+Verdes+Mares,+Goianira+-+GO,+75370-000"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Traçar Rota no Google Maps
+            </a>
+            <a href="tel:+5562992537012" class="btn btn-secondary">
+              Ligar Agora
+            </a>
+          </div>
+        </div>
+
+        <div class="map-card">
+          <iframe
+            title="Mapa Kennis Burguer Goianira"
+            src="https://www.google.com/maps?q=R.+Faria+Lima,+538+-+Vila+Verdes+Mares,+Goianira+-+GO,+75370-000&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contato">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">KENNIS BURGUER</span>
+        <p>R. Faria Lima, 538 - Vila Verdes Mares, Goianira - GO, 75370-000</p>
+        <p>Abre às 18:00 · (62) 99253-7012</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#diferenciais">Diferenciais</a>
+        <a href="#localizacao">Localização</a>
+        <a href="https://pedido.anota.ai" target="_blank" rel="noopener noreferrer">Anota.ai</a>
+        <a href="https://wa.me/5562992537012" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cart-overlay" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Sacola de pedidos" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Sua Sacola</h2>
+      <button class="close-cart" id="close-cart-btn" aria-label="Fechar sacola">✕</button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+      <p class="cart-empty">Sua sacola está vazia. Adicione itens do cardápio!</p>
+    </div>
+
+    <div class="cart-footer">
+      <div class="order-options">
+        <label class="option-label">
+          <input type="radio" name="orderType" value="Delivery" checked />
+          <span>Delivery</span>
+        </label>
+        <label class="option-label">
+          <input type="radio" name="orderType" value="Retirar no local" />
+          <span>Retirar no local</span>
+        </label>
+      </div>
+
+      <input
+        type="text"
+        id="customer-name"
+        class="cart-input"
+        placeholder="Seu nome"
+        aria-label="Seu nome"
+      />
+      <input
+        type="text"
+        id="customer-address"
+        class="cart-input"
+        placeholder="Endereço em Goianira (para delivery)"
+        aria-label="Endereço para delivery"
+      />
+
+      <div class="cart-total-row">
+        <span>Total</span>
+        <strong id="cart-total">R$ 0,00</strong>
+      </div>
+
+      <button class="btn btn-primary btn-full" id="send-whatsapp-btn">
+        Finalizar Pedido no WhatsApp
+      </button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
